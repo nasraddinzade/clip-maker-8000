@@ -1,0 +1,647 @@
+{
+  "_comment": "Пример заполнен роликом The Door (Very Serious Pictures, финал v42, 23.11.2026). Бренд студии — brand.*, фильм — film.*, рамки проверок — checks.*. Времена в секундах ролика при 30 fps; время события, к которому привязан обрыв звука или титр, хранить точной дробью кадра (N/30). Поля описаны в README.",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "brand": {
+    "studioWords": [
+      "VERY",
+      "SERIOUS",
+      "PICTURES"
+    ],
+    "email": "hello@example.com",
+    "cardLine": "We take your product more seriously than you do.",
+    "palette": "v2",
+    "palettes": {
+      "v1": {
+        "label": "Охра и кобальт",
+        "paper": "#EFE5CE",
+        "mustard": "#CFA24A",
+        "ochre": "#B0743A",
+        "shade": "#8A5A2E",
+        "ink": "#16120E",
+        "bar": "#0F0D0B",
+        "accent": "#2B4C8C"
+      },
+      "v2": {
+        "label": "Охра и терракота",
+        "paper": "#F2E8D2",
+        "mustard": "#D4A84E",
+        "ochre": "#B97B3C",
+        "shade": "#93602F",
+        "ink": "#17130F",
+        "bar": "#100E0C",
+        "accent": "#B5432A"
+      },
+      "v3": {
+        "label": "Глухая горчица и бутылочный",
+        "paper": "#E9DEC3",
+        "mustard": "#BE9235",
+        "ochre": "#9C6430",
+        "shade": "#74491F",
+        "ink": "#120F0C",
+        "bar": "#0C0B09",
+        "accent": "#2E5E4B"
+      }
+    },
+    "frame": {
+      "aspect": 1.3333,
+      "top": 520,
+      "view": {
+        "cx": 520,
+        "y0": 90
+      },
+      "subInside": 1222
+    },
+    "grain": {
+      "opacity": 0.11,
+      "paper": 0.1
+    },
+    "font": "Cormorant Garamond",
+    "cardLines": [
+      "We take your product",
+      "more seriously than you do."
+    ],
+    "studioKind": "AN ADVERTISING STUDIO",
+    "frameVariants": {
+      "16x9": {
+        "aspect": 1.7778
+      }
+    },
+    "cta": "Want an ad like this?",
+    "handleLine": "DM us @your_studio"
+  },
+  "film": {
+    "product": {
+      "name": "TRUCE",
+      "kind": "HINGE OIL",
+      "tagline": "Silence. Thirty years in the making."
+    },
+    "opening": {
+      "creak": [
+        0.12,
+        0.75
+      ],
+      "flinch": 0.33,
+      "voiceAt": 0.9
+    },
+    "duration": 32.2667,
+    "shots": [
+      {
+        "id": "s1",
+        "kind": "hall",
+        "from": 0.0,
+        "to": 3.0,
+        "p": {
+          "pose": "young",
+          "x": 430,
+          "clock": [
+            0.33,
+            0.9
+          ],
+          "creaks": [
+            0.12
+          ],
+          "hair": 2,
+          "step": 0.9,
+          "notice": [
+            {
+              "legacy": true,
+              "look": 1.0,
+              "lookY": 0,
+              "face": 1.0,
+              "turn": 0.2,
+              "hold": 0.5,
+              "back": 0.4,
+              "neck": 6,
+              "lean": 2,
+              "hunch": 0.1
+            }
+          ],
+          "rest": {
+            "look": 0.0,
+            "lookY": 0.0,
+            "face": 0.0
+          },
+          "idle": [
+            {
+              "at": 1.85,
+              "kind": "exhale"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s2a",
+        "kind": "hall",
+        "from": 3.0,
+        "to": 5.216,
+        "p": {
+          "pose": "case",
+          "prop": "case",
+          "x": 430,
+          "clock": [
+            0.08,
+            0.2
+          ],
+          "creaks": [
+            3.346
+          ],
+          "hair": 1,
+          "belly": 0.6,
+          "step": 0.6,
+          "moustache": true,
+          "hat": true,
+          "notice": [
+            {
+              "delay": 0.3,
+              "turn": 0.55,
+              "lead": 0.1,
+              "hold": 0.3,
+              "back": 0.6,
+              "look": 0.75,
+              "lookY": 0,
+              "face": 0.6,
+              "prep": -3,
+              "neck": 2,
+              "lean": 2,
+              "hunch": 0.15,
+              "exhale": 0.1
+            }
+          ],
+          "rest": {
+            "look": 0.0,
+            "lookY": 0.0,
+            "face": 0.0
+          }
+        }
+      },
+      {
+        "id": "s2b",
+        "kind": "hall",
+        "from": 5.216,
+        "to": 7.431,
+        "p": {
+          "pose": "case",
+          "prop": "case",
+          "x": 430,
+          "clock": [
+            0.42,
+            0.55
+          ],
+          "creaks": [
+            5.493
+          ],
+          "belly": 0.9,
+          "glasses": true,
+          "step": 0.6,
+          "moustache": true,
+          "hat": true,
+          "notice": [
+            {
+              "delay": 0.4,
+              "turn": 0.6,
+              "lead": 0.1,
+              "hold": 0.2,
+              "back": 0.6,
+              "look": 0.667,
+              "lookY": 0,
+              "face": 0.4,
+              "prep": -2.5,
+              "neck": 1.5,
+              "lean": 1.5,
+              "hunch": 0.12,
+              "exhale": 0.1
+            }
+          ],
+          "rest": {
+            "look": 0.0,
+            "lookY": 0.0,
+            "face": 0.0
+          }
+        }
+      },
+      {
+        "id": "s2c",
+        "kind": "hall",
+        "from": 7.431,
+        "to": 9.369,
+        "p": {
+          "pose": "old",
+          "prop": "cane",
+          "x": 430,
+          "clock": [
+            0.83,
+            0.2
+          ],
+          "creaks": [
+            7.708
+          ],
+          "belly": 0.4,
+          "glasses": true,
+          "step": 0.6,
+          "notice": [
+            {
+              "delay": 0.5,
+              "turn": 0.65,
+              "lead": 0.12,
+              "hold": 0.15,
+              "back": 0.6,
+              "look": 0.5625,
+              "lookY": 0.1,
+              "face": 0.3,
+              "prep": -2,
+              "neck": 1,
+              "lean": 1,
+              "hunch": 0.1,
+              "exhale": 0.08
+            }
+          ],
+          "rest": {
+            "look": 0.0,
+            "lookY": 0.0,
+            "face": 0.0
+          }
+        }
+      },
+      {
+        "id": "s3",
+        "kind": "rain",
+        "from": 9.369,
+        "to": 16.016,
+        "p": {
+          "creaks": [
+            9.646,
+            12.139
+          ],
+          "turn": 13.523,
+          "glasses": true,
+          "view": {
+            "cx": 520,
+            "y0": 90
+          },
+          "step": 0.5,
+          "notice": [
+            {
+              "delay": 0.6,
+              "turn": 0.8,
+              "lead": 0.15,
+              "hold": 0.2,
+              "back": 0.9,
+              "look": 0.2,
+              "lookY": 0,
+              "face": 0.1,
+              "prep": -1.5,
+              "neck": 0.5,
+              "lean": 0.5,
+              "hunch": 0.08,
+              "exhale": 0.12
+            },
+            {
+              "delay": 0.7,
+              "turn": 0.7,
+              "lead": 0.15,
+              "hold": 0.1,
+              "back": 0.8,
+              "look": 0.1,
+              "lookY": 0,
+              "face": 0.0,
+              "prep": -1,
+              "blink": 1,
+              "exhale": 0.12
+            }
+          ],
+          "rest": {
+            "look": 0.0,
+            "lookY": 0.0,
+            "face": 0.0
+          },
+          "idle": [
+            {
+              "at": 14.85,
+              "kind": "shift"
+            }
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "kind": "vial",
+        "from": 16.016,
+        "to": 18.854,
+        "p": {
+          "delay": 0.138,
+          "lift": 2.492,
+          "view": {
+            "cx": 540,
+            "y0": 0
+          }
+        }
+      },
+      {
+        "id": "s4b",
+        "kind": "hinge",
+        "from": 18.854,
+        "to": 20.054,
+        "p": {
+          "view": {
+            "cx": 540,
+            "y0": 0
+          },
+          "touch": 0.8883
+        }
+      },
+      {
+        "id": "s5a",
+        "kind": "open",
+        "from": 20.054,
+        "to": 21.8341,
+        "p": {
+          "pose": "oilLow",
+          "x": 532,
+          "clock": [
+            0.83,
+            0.2
+          ],
+          "openAt": 20.1,
+          "openDur": 1.7341,
+          "glasses": true,
+          "cane2": true,
+          "ajar0": 0.82,
+          "openEase": "sineOut"
+        }
+      },
+      {
+        "id": "s5b",
+        "kind": "tear",
+        "from": 21.8341,
+        "to": 23.3977,
+        "p": {
+          "tearAt": 22.104,
+          "tearDur": 1.186,
+          "view": {
+            "cx": 520,
+            "y0": 60
+          }
+        }
+      },
+      {
+        "id": "s6",
+        "kind": "product",
+        "from": 23.3977,
+        "to": 29.2827,
+        "p": {
+          "view": {
+            "cx": 520,
+            "y0": 80
+          }
+        }
+      },
+      {
+        "id": "s7",
+        "kind": "card",
+        "from": 29.2827,
+        "to": 32.2667,
+        "p": {
+          "close": 0.45
+        }
+      }
+    ],
+    "titles": [
+      {
+        "place": "credit",
+        "from": -1,
+        "to": 2.9
+      },
+      {
+        "place": "sdh",
+        "lines": [
+          "[DOOR CREAKS]"
+        ],
+        "from": 0.12,
+        "to": 1.592
+      },
+      {
+        "place": "sub",
+        "lines": [
+          "One man. One door."
+        ],
+        "from": 0.9,
+        "to": 3.179
+      },
+      {
+        "place": "sdh",
+        "lines": [
+          "[DOOR CREAKS AGAIN]"
+        ],
+        "from": 3.346,
+        "to": 5.066
+      },
+      {
+        "place": "sub",
+        "lines": [
+          "Thirty years."
+        ],
+        "from": 4.039,
+        "to": 5.339
+      },
+      {
+        "place": "top",
+        "lines": [
+          "HE NEVER",
+          "SAID A WORD"
+        ],
+        "from": 5.493,
+        "to": 9.319
+      },
+      {
+        "place": "sdh",
+        "lines": [
+          "[CREAKING CONTINUES]"
+        ],
+        "from": 5.493,
+        "to": 7.331
+      },
+      {
+        "place": "sdh",
+        "lines": [
+          "[CREAKING CONTINUES]"
+        ],
+        "from": 7.708,
+        "to": 9.269
+      },
+      {
+        "place": "sdh",
+        "lines": [
+          "[RAIN] [DOOR CREAKS]"
+        ],
+        "from": 9.646,
+        "to": 11.989
+      },
+      {
+        "place": "top",
+        "lines": [
+          "THE DOOR NEVER",
+          "STOPPED CREAKING"
+        ],
+        "from": 9.923,
+        "to": 15.916
+      },
+      {
+        "place": "sdh",
+        "lines": [
+          "[DOOR CREAKS, AS IT ALWAYS HAS]"
+        ],
+        "from": 12.139,
+        "to": 16.016
+      },
+      {
+        "place": "sub",
+        "lines": [
+          "Until today."
+        ],
+        "from": 16.847,
+        "to": 18.654
+      },
+      {
+        "place": "sdh",
+        "lines": [
+          "[SILENCE]"
+        ],
+        "from": 20.1323,
+        "to": 23.236
+      },
+      {
+        "place": "product",
+        "from": 23.675,
+        "to": 28.883
+      },
+      {
+        "place": "sub",
+        "lines": [
+          "Silence.",
+          "Thirty years in the making."
+        ],
+        "from": 23.883,
+        "to": 28.883
+      }
+    ],
+    "sdhVariant": "B, последний скрип «as it always has» (решение человека 23.11.2026)",
+    "voice": {
+      "engine": "ElevenLabs eleven_v3, Matt (0aXOy31Cjamp6gJcyqYu), без тегов, stability 1.0, seed 4207; весь текст одним запросом, нарезка по тишине",
+      "dir": "voice/final_el_v42",
+      "lengths": "voice/final_el_v42/lengths.json",
+      "lines": [
+        {
+          "file": "01_man.wav",
+          "speechAt": 0.9
+        },
+        {
+          "file": "02_door.wav",
+          "speechAt": 2.4
+        },
+        {
+          "file": "03_thirty.wav",
+          "speechAt": 4.039
+        },
+        {
+          "file": "04_until.wav",
+          "speechAt": 16.847
+        },
+        {
+          "file": "05_silence.wav",
+          "speechAt": 23.883
+        },
+        {
+          "file": "06_thirty.wav",
+          "speechAt": 25.544
+        }
+      ]
+    },
+    "title": "THE DOOR",
+    "music": {
+      "file": "mix/track3_48k.wav",
+      "cutAt": 19.9333,
+      "trackCut": 71.7333,
+      "trackStart": 51.8,
+      "rampFrom": 0.0,
+      "rampTo": 19.45,
+      "rampDb": -8,
+      "resumeAt": 23.3977,
+      "trackResume": 71.75,
+      "settleDb": -8,
+      "settleFrom": 23.998,
+      "settleDur": 1.2,
+      "fadeFrom": 28.767
+    },
+    "sfx": [
+      {
+        "file": "mix/mixkit_1317.wav",
+        "onset": 0.046,
+        "pre": 0.02,
+        "tailFade": 0.06,
+        "at": 19.9333,
+        "peakRelCreak": -10.0
+      }
+    ],
+    "cover": {
+      "caption": "[DOOR CREAKS]"
+    },
+    "sounds": {
+      "creak": "mix/creak_48k.wav",
+      "creakLufs": -19.0,
+      "ambience": [
+        {
+          "file": "mix/rain_48k.wav",
+          "shot": "s3",
+          "lufs": -30.0
+        }
+      ]
+    }
+  },
+  "checks": {
+    "_comment": "Рамки для checks/sync_check.py и checks/silence_sync.py в координатах полного кадра 1080×1920, [x0, y0, x1, y1]. Значения примера The Door: у новой истории двери и капли в других местах, рамки задать заново по стоп-кадрам (дверь — вырез, где створка двигается на скрипе; капля — светлое пятно на носике маслёнки до касания).",
+    "doorBox": {
+      "hall": [
+        738,
+        510,
+        990,
+        990
+      ],
+      "rain": [
+        850,
+        570,
+        1070,
+        990
+      ],
+      "hinge": [
+        600,
+        540,
+        760,
+        820
+      ],
+      "open": [
+        738,
+        510,
+        990,
+        990
+      ]
+    },
+    "dropBox": [
+      556,
+      730,
+      624,
+      930
+    ],
+    "maxHold": 0.7,
+    "acceptedHolds": [
+      {
+        "from": 18.8,
+        "to": 19.7,
+        "why": "набухание капли на носике перед касанием — задуманный отдых (решение человека, rhythm.md проекта); примера The Door"
+      }
+    ]
+  }
+}
