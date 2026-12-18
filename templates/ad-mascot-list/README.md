@@ -32,11 +32,11 @@
 
 ## Порядок
 
-1. Скопируй шаблон в проект (`projects/<имя>/reel` или рядом с копией правил), `npm ci` (версии закреплены без `^`). Remotion 4.0.544, лицензия как в `video-ad-craft`.
+1. Скопируй шаблон в проект (`projects/<имя>/reel` или рядом с копией правил), `npm install` (lock-файла в шаблоне нет, `npm ci` падает; версии закреплены без `^`). До первого кадра пройди `reference/ad-template-mascot-list.md`, раздел 8: ошибки кода, которые надо исправить в копии, и раздел 9, если ролик не на русском. Remotion 4.0.544, лицензия как в `video-ad-craft`.
 2. Цвета и эстетику спроси у человека (`CLAUDE.md`, «Цвета и эстетика»): покажи `--props='{"theme":"sky"}'` и другие темы одними и теми же кадрами. Новая палитра это новая запись в `src/theme.ts`.
 3. Заполни `config.json`: тексты хука, шагов, экранов, наклеек, финала, карточки. Подпись заголовка в одну строку не длиннее около 16 знаков при 96 px, иначе две строки (`lines`).
 4. Голос: `python scripts/voice_probes.py путь/.env` (пробы слушает человек), затем `voice_full.py`, затем `.venv-whisper/Scripts/python scripts/whisper_check.py` (расхождения проверить на слух), затем `python scripts/build_timeline.py` (печатает сцены; шаг короче 8 с помечен).
-5. Музыка: `python scripts/beat.py music/track.mp3`, затем `python scripts/mix.py` (пишет `music.start` в конфиг).
+5. Музыка: `python scripts/beat.py music/track.mp3` (сверь темп с ×2/3: на «Okay» скрипт дал 155 вместо 103,34), затем `python scripts/mix.py` (пишет `music.start` в конфиг).
 6. Стоп-кадры: `npx remotion still --port=3417 src/index.ts Reel out/f.png --frame=N` на хук, каждый шаг, карточку; лист в 360 человеку.
 7. Ролик: `bash scripts/render.sh имя`, затем один раз `bash checks/run_checks.sh out/имя.mp4`. Ревьюер свежим субагентом один раз (`video-qa`).
 
