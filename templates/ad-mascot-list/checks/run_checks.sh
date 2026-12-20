@@ -19,4 +19,4 @@ echo "== каждый кадр: зона, размер, срез, маскот";
 echo "== участки без подписи";                        python checks/caption_gaps.py check/audit_all | tail -1
 echo "== длины";                                      PYTHONIOENCODING=utf-8 python "$TOOLS/audio_check.py" lengths "$VIDEO" | tail -1
 echo "== громкость";                                  PYTHONIOENCODING=utf-8 python "$TOOLS/audio_check.py" loud "$VIDEO"
-echo "== движение (реклама: неподвижно не дольше 0,7 с)"; PYTHONIOENCODING=utf-8 python "$TOOLS/motion.py" --video "$VIDEO" | tail -3 | head -1
+echo "== движение (реклама: неподвижно не дольше 0,7 с)"; PYTHONIOENCODING=utf-8 python "$TOOLS/motion.py" --max-hold 0.7 --video "$VIDEO" | tail -3 | head -2
